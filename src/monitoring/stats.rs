@@ -83,7 +83,7 @@ impl SensorStats {
     }
     /// Arithmetic mean of all valid readings.
     pub fn average(&self) -> Option<f64> {
-        (self.valid_samples > 0).then(|| self.sum / self.valid_samples as f64)
+        (self.valid_samples > 0).then_some(self.sum / self.valid_samples as f64)
     }
     /// Number of valid readings.
     pub fn valid_samples(&self) -> u64 {

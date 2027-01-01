@@ -143,7 +143,7 @@ unsafe fn wide_to_string(p: *const u16) -> String {
 /// Mean of per-CPU load percentages, `None` when there are none.
 pub fn mean_load(values: impl Iterator<Item = f64>) -> Option<f64> {
     let (sum, n) = values.fold((0.0, 0usize), |(s, n), v| (s + v, n + 1));
-    (n > 0).then(|| sum / n as f64)
+    (n > 0).then_some(sum / n as f64)
 }
 
 /// Parses a `Processor Information` instance name such as `0,12`.

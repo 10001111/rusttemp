@@ -119,7 +119,7 @@ pub fn decode_core_voltage(raw: u64) -> Option<f64> {
 
 /// Busy frequency from summed APERF/MPERF deltas (turbostat "Bzy_MHz").
 pub fn busy_mhz(reference_mhz: f64, delta_aperf: u64, delta_mperf: u64) -> Option<f64> {
-    (delta_mperf > 0).then(|| reference_mhz * delta_aperf as f64 / delta_mperf as f64)
+    (delta_mperf > 0).then_some(reference_mhz * delta_aperf as f64 / delta_mperf as f64)
 }
 
 #[cfg(test)]

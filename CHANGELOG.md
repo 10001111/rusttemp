@@ -6,6 +6,14 @@ All notable changes to RustTemp are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.1.2] - 2027-01-01
+
+### Changed
+
+- Updated the bundled Rust libraries to their latest versions that support
+  Rust 1.85, including `clap` 4.6.10, `ctrlc` 3.5.4, `serde` 1.0.230 and
+  `serde_json` 1.0.158. Commands, options and output are unchanged.
+
 ## [0.1.1] - 2026-11-14
 
 ### Changed
@@ -63,6 +71,7 @@ First public release.
 - **GitHub Actions** for CI (format, clippy, tests on Windows and Linux,
   MSRV) and for release builds.
 
-[Unreleased]: https://github.com/10001111/rusttemp/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/10001111/rusttemp/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/10001111/rusttemp/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/10001111/rusttemp/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/10001111/rusttemp/releases/tag/v0.1.0
